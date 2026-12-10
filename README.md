@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/grey-tab?ref=github)
 
-![Grey Tab template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21018-af52-7204-a444-0191d6ae2040/1796180482564.webp)
+![Grey Tab](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21018-af52-7204-a444-0191d6ae2040/1796180482564.webp)
 
 [Download the sample PDF](grey-tab.pdf)
 

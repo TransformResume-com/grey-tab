@@ -16,6 +16,14 @@ A clean two-column resume in a light geometric sans, made for engineers and tech
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A clean two-column resume in a light geometric sans, made for engineers and technical professionals.
+
+## Keywords
+
+Grey Tab resume template, Grey Tab resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
